@@ -22,7 +22,7 @@ function Login() {
     try {
 
       const response = await axios.post(
-        "https://login-app-yli3.onrender.com",
+        "https://login-app-yli3.onrender.com/login",
         { username, password }
       );
 
