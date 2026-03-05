@@ -17,7 +17,12 @@ const PORT = 5000;
 /*
 Login API
 POST /login
+
 */
+app.get("/", (req, res) => {
+  res.send("Backend server is running 🚀");
+});
+
 app.post("/login", (req, res) => {
 
     // Get username and password from request body
